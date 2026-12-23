@@ -1,0 +1,29 @@
+:root {
+--color-bg-page: #040b08;
+/* Header */
+--color-bg-header: #07140f;
+--color-border-header: #00d98b;
+/* Accent color */
+--first-accent-color: #00d98b;
+--second-accent-color: #ffc400;
+/* Footer */
+--color-text-footer: #8fb5a3;
+--color-bg-footer: #050f0a;
+--color-border-footer: #ffc400;
+/* Navigation */
+--color-bg-nav: #07140f;
+--color-text-nav: #d8f5e6;
+--color-text-nav-hover: #00d98b;
+--color-icon-menu: #00d98b;
+/* Text */
+--color-text: #eafff4;
+/* Buttons and Banner */
+--color-border-btn-primary: #00d98b;
+--color-text-btn-primary: #03140c;
+--color-bg-btn-primary: #00d98b;
+--color-text-bonus: #ffc400;
+--color-bg-banner: #0a1a14;
+/* Other */
+--color-border-table: #17382b;
+--color-bg-section: #0a1a14;
+}
